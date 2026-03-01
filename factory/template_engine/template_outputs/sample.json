@@ -1,0 +1,24 @@
+{
+  "name": "Short Lease Summary",
+  "version": 1,
+  "tabs": [
+    {
+      "title": "Lease Info",
+      "is_default": true,
+      "dividers": [
+        {
+          "name": "parties",
+          "title": "Parties",
+          "fields": [
+            {
+              "provision_name": "tenant_name",
+              "display_name": "Tenant Name",
+              "type": "text",
+              "required": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
